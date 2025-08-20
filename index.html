@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">My Portfolio</div>
+      <div class="menu-icon" onclick="navClick()">☰</div>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="first-section1">
+      <div class="left-section1">
+        <p>Hello,</p>
+        <h2>My name is <span class="highlight">u.v.v.s.n.Murthy</span></h2>
+        <h2>I'm a Front-End Developer</h2>
+        <span id="element"></span>
+      </div>
+      <div class="right-section1">
+        <img src="Images/Hero.png" alt="heroImage" />
+      </div>
+    </section>
+
+    <section id="about" class="second-section">
+      <h2 class="main-heading">About</h2>
+      <h2 class="side-heading">Profile Summary:</h2>
+      <div class="summary">
+        <div class="left-summary">
+          <img src="Images/profile.jpg" alt="" />
+        </div>
+        <div class="right-summary">
+          <p>
+            Motivated and detail-oriented Front-End Developer with a strong
+            foundation in HTML, CSS, and JavaScript. Skilled in building
+            responsive and user-friendly web interfaces with a focus on clean
+            code, performance, and accessibility. Familiar with modern
+            frameworks like React and libraries such as Bootstrap. Passionate
+            about UI/UX design, continuous learning, and delivering high-quality
+            digital experiences. Able to collaborate effectively in team
+            environments and adapt quickly to new technologies.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="third-section">
+      <h2 class="main-heading">Education</h2>
+
+      <div class="edu">
+        <div class="edu-card">
+          <h2>Computer Science and Engineering</h2>
+          <p> ABR college of engineering and technology</p>
+          <p>CGPA : 7.05</p>
+          <p>Year of Graduation: 2024</p>
+        </div>
+
+        <div class="edu-card">
+          <h2>(diploma) mechanical</h2>
+          <p>Prasiddha colleage of engineering and technology</p>
+          <p>CGPA : 7.14</p>
+          <p>Year of Completion: 2020</p>
+        </div>
+
+        <div class="edu-card">
+          <h2>SSC (10th Grade)</h2>
+          <p>Z.P.H School thanelanka</p>
+          <p>CGPA : 8.3</p>
+          <p>Year of Completion: 2016</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="fourth-section">
+      <h2 class="main-heading">Projects</h2>
+      <div class="project-cards">
+        <div class="project-card">
+          <div class="project-card-right">
+            <img src="./images/portfolio.jpg" alt="Project 1" />
+          </div>
+          <div class="project-card-left">
+            <h2 class="side-heading">Portfolio Website</h2>
+            <p>
+              Project description: A personal portfolio website showcasing
+              skills, projects, and contact information. Designed with a modern
+              UI and responsive layout.
+            </p>
+            <br />
+            <p><b>Technologies used:</b> HTML, CSS, JavaScript</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card-right">
+            <img src="./Images/todo.png" alt="Project 3" />
+          </div>
+          <div class="project-card-left">
+            <h2 class="side-heading">To-Do List App</h2>
+            <p>
+              Project description: A task management application that allows
+              users to add, edit, and delete tasks with a simple and interactive
+              UI.
+            </p>
+            <br />
+            <p><b>Technologies used:</b> HTML, CSS, JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="fourth-section">
+      <h2 class="main-heading">Skills</h2>
+      <div class="skill-inner">
+        <div class="skill-head">
+          <div class="skill-img">
+            <img src="./Images/icons8-html-5-50.png" alt="Project 1" />
+            <h3>HTML</h3>
+          </div>
+          <div class="skill-img">
+            <img src="./Images/icons8-css-48.png" alt="Project 1" />
+            <h3>CSS</h3>
+          </div>
+          <div class="skill-img">
+            <img
+              src="./Images/icons8-javascript-logo-50.png"
+              alt="Project 1"
+              id="js-img"
+            />
+            <h3>JS</h3>
+          </div>
+        </div>
+
+        <div class="skill-head">
+          <div class="skill-img">
+            <img src="./Images/icons8-github-64.png" alt="Project 1" />
+            <h3>GitHub</h3>
+          </div>
+          <div class="skill-img">
+            <img
+              src="./Images/icons8-visual-studio-code-2019-50.png"
+              alt="Project 1"
+            />
+            <h3>VS Code</h3>
+          </div>
+          <div class="skill-img">
+            <img src="Images/icons8-figma-50.png" alt="Project 1" />
+            <h3>Figma</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2 class="main-heading">Contact Me</h2>
+      <div class="contact-container">
+        <iframe
+          src="https://docs.google.com/forms/d/e/1FAIpQLScYx29aNJ_iXq-zF6OiGW5LbNeVjdeLFT52YPshC_NecLobmA/viewform?embedded=true"
+          width="90%"
+          height="1000px"
+          frameborder="0"
+          marginheight="0"
+          marginwidth="0"
+          scrolling="no"
+        >
+          Loading…
+        </iframe>
+      </div>
+    </section>
+
+    <section>
+      <div class="social-media-container">
+        <a href=""><img src="Images/icons8-linkedin-48.png" alt="" /></a>
+        <a href=""><img src="Images/icons8-github-last-48 (1).png" alt="" /></a>
+        <a href=""><img src="Images/icons8-email-48.png" alt="" /></a>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
